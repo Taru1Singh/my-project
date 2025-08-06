@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h3>Registration Form</h3>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" name="name"  placeholder="Enter your name" required><br><br>
+
+        <label>Age:</label>
+        <input type="text" name="age"  placeholder="Enter your age" required><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"  required><br><br>
+
+        
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other<br><br>
+
+        <label>Skills:</label>
+
+        <input type="checkbox" id="c" name="skills" value="C">
+        <label for="c">C</label>
+
+        <input type="checkbox" id="cpp" name="skills" value="C++">
+        <label for="cpp">C++</label>
+
+        <input type="checkbox" id="java" name="skills" value="Java">
+        <label for="java">Java</label>
+
+        <input type="checkbox" id="python" name="skills" value="Python">
+        <label for="python">Python</label>
+
+        <input type="checkbox" id="kotlin" name="skills" value="Kotlin">
+        <label for="kotlin">Kotlin</label><br><br>
+
+        <label>Branch:</label><br>
+        <select name="branch" required>
+            <option value="">--Select Branch--</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics</option>
+            <option value="ME">Mechanical</option>
+            <option value="CE">Civil</option>
+            <option value="EE">Electrical</option>
+        </select><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

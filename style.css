@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    background-image: url("/images/registration_form.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    text-align: center;
+    background-color: beige;
+    border:10px solid burlywood;
+    padding: 20px;
+    margin: 20px auto;
+    box box-sizing: border-box;
+    width:500px;
+}
+
+h3{
+    text-align: center;
+    font: bold 24px Arial, sans-serif;
+}
